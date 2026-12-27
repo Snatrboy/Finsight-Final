@@ -1,0 +1,817 @@
+{
+  "tag": "main",
+  "props": {
+    "className": "main-content view-page",
+    "id": "dataset",
+    "hidden": true
+  },
+  "children": [
+    {
+      "tag": "section",
+      "props": {
+        "className": "hero"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {},
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "eyebrow"
+              },
+              "children": [
+                "Research / Dataset Explorer"
+              ]
+            },
+            {
+              "tag": "h1",
+              "props": {},
+              "children": [
+                "Eksplorasi Dataset"
+              ]
+            },
+            {
+              "tag": "p",
+              "props": {},
+              "children": [
+                "Telusuri sebaran ulasan, sumber label, aspek, dan polaritas pada aplikasi keuangan."
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "props": {
+            "className": "pill"
+          },
+          "children": [
+            {
+              "tag": "i",
+              "props": {},
+              "children": []
+            },
+            "Agregat · Tanpa ulasan mentah"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "mod-grid four"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {
+            "className": "micro-kpi"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "title"
+              },
+              "children": [
+                "Ulasan dikumpulkan"
+              ]
+            },
+            {
+              "tag": "strong",
+              "props": {},
+              "children": [
+                "100.000"
+              ]
+            },
+            {
+              "tag": "span",
+              "props": {
+                "className": "hint"
+              },
+              "children": [
+                "10 aplikasi"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "micro-kpi"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "title"
+              },
+              "children": [
+                "Ulasan bersih"
+              ]
+            },
+            {
+              "tag": "strong",
+              "props": {},
+              "children": [
+                "68.549"
+              ]
+            },
+            {
+              "tag": "span",
+              "props": {
+                "className": "hint"
+              },
+              "children": [
+                "68,55% data awal"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "micro-kpi"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "title"
+              },
+              "children": [
+                "Gold label"
+              ]
+            },
+            {
+              "tag": "strong",
+              "props": {},
+              "children": [
+                "1.098"
+              ]
+            },
+            {
+              "tag": "span",
+              "props": {
+                "className": "hint"
+              },
+              "children": [
+                "Label manual"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "micro-kpi"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "title"
+              },
+              "children": [
+                "Aplikasi OOD"
+              ]
+            },
+            {
+              "tag": "strong",
+              "props": {},
+              "children": [
+                "02"
+              ]
+            },
+            {
+              "tag": "span",
+              "props": {
+                "className": "hint"
+              },
+              "children": [
+                "GoPay dan Livin by Mandiri"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "panel",
+        "style": {
+          "marginBottom": "14px"
+        }
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {
+            "className": "panel-head"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {},
+              "children": [
+                {
+                  "tag": "h2",
+                  "props": {
+                    "className": "panel-title"
+                  },
+                  "children": [
+                    "Eksplorasi Terarah"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "props": {
+                    "className": "panel-subtitle"
+                  },
+                  "children": [
+                    "Sumber label manual dan model dipisahkan agar interpretasi tidak bias."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "props": {
+                "className": "outline-button",
+                "id": "downloadDataset"
+              },
+              "children": [
+                {
+                  "tag": "svg",
+                  "props": {
+                    "className": "icon tiny"
+                  },
+                  "children": [
+                    {
+                      "tag": "use",
+                      "props": {
+                        "href": "#ic-download"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                "CSV"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "row-fields",
+            "style": {
+              "gridTemplateColumns": "repeat(3,minmax(0,1fr))",
+              "marginTop": "19px"
+            },
+            "id": "dataFilters"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "field"
+              },
+              "children": [
+                {
+                  "tag": "label",
+                  "props": {
+                    "htmlFor": "dataApp"
+                  },
+                  "children": [
+                    "Aplikasi"
+                  ]
+                },
+                {
+                  "tag": "select",
+                  "props": {
+                    "id": "dataApp"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "field"
+              },
+              "children": [
+                {
+                  "tag": "label",
+                  "props": {
+                    "htmlFor": "dataSource"
+                  },
+                  "children": [
+                    "Sumber label"
+                  ]
+                },
+                {
+                  "tag": "select",
+                  "props": {
+                    "id": "dataSource"
+                  },
+                  "children": [
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "model"
+                      },
+                      "children": [
+                        "Prediksi model"
+                      ]
+                    },
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "manual"
+                      },
+                      "children": [
+                        "Anotasi manual"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "field"
+              },
+              "children": [
+                {
+                  "tag": "label",
+                  "props": {
+                    "htmlFor": "dataClass"
+                  },
+                  "children": [
+                    "Kelas yang ditampilkan"
+                  ]
+                },
+                {
+                  "tag": "select",
+                  "props": {
+                    "id": "dataClass"
+                  },
+                  "children": [
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "mentioned"
+                      },
+                      "children": [
+                        "Hanya aspek dibahas"
+                      ]
+                    },
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "all"
+                      },
+                      "children": [
+                        "Termasuk tidak dibahas"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "mod-grid a35"
+      },
+      "children": [
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Komposisi Label"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle",
+                        "id": "datasetSummaryDesc"
+                      },
+                      "children": [
+                        "—"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "id": "datasetSummary",
+                "className": "stack",
+                "style": {
+                  "marginTop": "20px"
+                }
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-foot"
+              },
+              "children": [
+                "Angka label bersifat ",
+                {
+                  "tag": "strong",
+                  "props": {},
+                  "children": [
+                    "aspek × kelas"
+                  ]
+                },
+                ", bukan jumlah ulasan unik. Satu ulasan memiliki enam label aspek."
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Sebaran Enam Aspek"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Distribusi tiap aspek berdasarkan filter yang dipilih."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "category-key",
+                "style": {
+                  "margin": "15px 0 10px"
+                }
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "i",
+                      "props": {
+                        "style": {
+                          "background": "#ec8060"
+                        }
+                      },
+                      "children": []
+                    },
+                    "Negatif"
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "i",
+                      "props": {
+                        "style": {
+                          "background": "#baaa92"
+                        }
+                      },
+                      "children": []
+                    },
+                    "Netral"
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "i",
+                      "props": {
+                        "style": {
+                          "background": "#5d7280"
+                        }
+                      },
+                      "children": []
+                    },
+                    "Positif"
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "props": {
+                    "id": "legendNot"
+                  },
+                  "children": [
+                    {
+                      "tag": "i",
+                      "props": {
+                        "style": {
+                          "background": "#dededb"
+                        }
+                      },
+                      "children": []
+                    },
+                    "Tidak dibahas"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "id": "datasetBars"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "chart-note"
+              },
+              "children": [
+                "Panjang tiap baris relatif terhadap total label pada aspek terpilih; tooltip menampilkan angka aktual."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "mod-grid a35"
+      },
+      "children": [
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Aplikasi dan Kelompok Uji"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Ulasan bersih dari sepuluh aplikasi."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "id": "datasetApps",
+                "style": {
+                  "marginTop": "19px"
+                }
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Tabel Label per Aspek"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Jumlah masing-masing kelas pada subset data."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "table-wrap"
+              },
+              "children": [
+                {
+                  "tag": "table",
+                  "props": {
+                    "className": "data-table"
+                  },
+                  "children": [
+                    {
+                      "tag": "thead",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "tr",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Aspek"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Tidak dibahas"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Negatif"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Netral"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Positif"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tbody",
+                      "props": {
+                        "id": "datasetRows"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-foot"
+              },
+              "children": [
+                "Berdasarkan ",
+                {
+                  "tag": "code",
+                  "props": {},
+                  "children": [
+                    "distribusi.csv"
+                  ]
+                },
+                " dan ",
+                {
+                  "tag": "code",
+                  "props": {},
+                  "children": [
+                    "ulasan_per_aplikasi.csv"
+                  ]
+                },
+                "; tidak menampilkan identitas pengguna."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "footer",
+      "props": {
+        "className": "footer page-footer"
+      },
+      "children": [
+        {
+          "tag": "span",
+          "props": {},
+          "children": [
+            "FinSight · Data Explorer"
+          ]
+        },
+        {
+          "tag": "span",
+          "props": {},
+          "children": [
+            "Distribusi model dan anotasi manusia tidak digabung tanpa label."
+          ]
+        }
+      ]
+    }
+  ]
+}

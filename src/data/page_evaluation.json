@@ -1,0 +1,916 @@
+{
+  "tag": "main",
+  "props": {
+    "className": "main-content view-page",
+    "id": "evaluation",
+    "hidden": true
+  },
+  "children": [
+    {
+      "tag": "section",
+      "props": {
+        "className": "hero"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {},
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "eyebrow"
+              },
+              "children": [
+                "Research / Evaluation"
+              ]
+            },
+            {
+              "tag": "h1",
+              "props": {},
+              "children": [
+                "Evaluasi Model"
+              ]
+            },
+            {
+              "tag": "p",
+              "props": {},
+              "children": [
+                "Bandingkan performa 44 konfigurasi penelitian pada In-Domain dan Out-of-Domain."
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "props": {
+            "className": "pill"
+          },
+          "children": [
+            {
+              "tag": "i",
+              "props": {},
+              "children": []
+            },
+            "Data evaluasi · Multi-seed"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "mod-grid four"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {
+            "className": "micro-kpi"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "title"
+              },
+              "children": [
+                "Konfigurasi tersedia"
+              ]
+            },
+            {
+              "tag": "strong",
+              "props": {},
+              "children": [
+                "44"
+              ]
+            },
+            {
+              "tag": "span",
+              "props": {
+                "className": "hint"
+              },
+              "children": [
+                "Fase A dan B"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "micro-kpi"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "title"
+              },
+              "children": [
+                "F1 terbaik · ID"
+              ]
+            },
+            {
+              "tag": "strong",
+              "props": {
+                "id": "bestID"
+              },
+              "children": [
+                "—"
+              ]
+            },
+            {
+              "tag": "span",
+              "props": {
+                "className": "hint"
+              },
+              "children": [
+                "F1 pasangan"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "micro-kpi"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "title"
+              },
+              "children": [
+                "F1 terbaik · OOD"
+              ]
+            },
+            {
+              "tag": "strong",
+              "props": {
+                "id": "bestOOD"
+              },
+              "children": [
+                "—"
+              ]
+            },
+            {
+              "tag": "span",
+              "props": {
+                "className": "hint"
+              },
+              "children": [
+                "F1 pasangan"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "micro-kpi"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "title"
+              },
+              "children": [
+                "Pembagian pengujian"
+              ]
+            },
+            {
+              "tag": "strong",
+              "props": {},
+              "children": [
+                "02"
+              ]
+            },
+            {
+              "tag": "span",
+              "props": {
+                "className": "hint"
+              },
+              "children": [
+                "ID / OOD"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "panel",
+        "style": {
+          "marginBottom": "14px"
+        }
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {
+            "className": "panel-head"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {},
+              "children": [
+                {
+                  "tag": "h2",
+                  "props": {
+                    "className": "panel-title"
+                  },
+                  "children": [
+                    "Filter Evaluasi"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "props": {
+                    "className": "panel-subtitle"
+                  },
+                  "children": [
+                    "Rerata F1/precision/recall pada tiap konfigurasi dan split, dari folder penelitian."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "row-fields",
+            "style": {
+              "gridTemplateColumns": "repeat(4,minmax(0,1fr))",
+              "marginTop": "18px"
+            },
+            "id": "evalFilters"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "field"
+              },
+              "children": [
+                {
+                  "tag": "label",
+                  "props": {
+                    "htmlFor": "evalSplit"
+                  },
+                  "children": [
+                    "Jenis pengujian"
+                  ]
+                },
+                {
+                  "tag": "select",
+                  "props": {
+                    "id": "evalSplit"
+                  },
+                  "children": [
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "test_ood"
+                      },
+                      "children": [
+                        "Out-of-Domain"
+                      ]
+                    },
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "test_id"
+                      },
+                      "children": [
+                        "In-Domain"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "field"
+              },
+              "children": [
+                {
+                  "tag": "label",
+                  "props": {
+                    "htmlFor": "evalPhase"
+                  },
+                  "children": [
+                    "Fase"
+                  ]
+                },
+                {
+                  "tag": "select",
+                  "props": {
+                    "id": "evalPhase"
+                  },
+                  "children": [
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "all"
+                      },
+                      "children": [
+                        "Semua fase"
+                      ]
+                    },
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "A"
+                      },
+                      "children": [
+                        "Fase A"
+                      ]
+                    },
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "B"
+                      },
+                      "children": [
+                        "Fase B"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "field"
+              },
+              "children": [
+                {
+                  "tag": "label",
+                  "props": {
+                    "htmlFor": "evalMetric"
+                  },
+                  "children": [
+                    "Metrik"
+                  ]
+                },
+                {
+                  "tag": "select",
+                  "props": {
+                    "id": "evalMetric"
+                  },
+                  "children": [
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "F1_pasangan"
+                      },
+                      "children": [
+                        "F1 pasangan"
+                      ]
+                    },
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "presisi"
+                      },
+                      "children": [
+                        "Presisi"
+                      ]
+                    },
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "recall"
+                      },
+                      "children": [
+                        "Recall"
+                      ]
+                    },
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "F1_deteksi"
+                      },
+                      "children": [
+                        "F1 deteksi"
+                      ]
+                    },
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "F1_sentimen"
+                      },
+                      "children": [
+                        "F1 sentimen"
+                      ]
+                    },
+                    {
+                      "tag": "option",
+                      "props": {
+                        "value": "akurasi"
+                      },
+                      "children": [
+                        "Akurasi"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "field"
+              },
+              "children": [
+                {
+                  "tag": "label",
+                  "props": {
+                    "htmlFor": "evalSearch"
+                  },
+                  "children": [
+                    "Cari konfigurasi"
+                  ]
+                },
+                {
+                  "tag": "input",
+                  "props": {
+                    "id": "evalSearch",
+                    "type": "search",
+                    "placeholder": "Nama model / metode…"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "mod-grid a35"
+      },
+      "children": [
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Peringkat Performa"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Sepuluh konfigurasi dengan skor tertinggi."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "id": "evalChart",
+                "style": {
+                  "marginTop": "14px"
+                }
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "chart-note"
+              },
+              "children": [
+                "Skor ditampilkan pada skala 0–1. F1 pasangan mengukur kecocokan aspek sekaligus polaritas."
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Detail Eksperimen"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Seluruh konfigurasi sesuai filter aktif."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "props": {
+                    "className": "outline-button",
+                    "id": "downloadEval"
+                  },
+                  "children": [
+                    {
+                      "tag": "svg",
+                      "props": {
+                        "className": "icon tiny"
+                      },
+                      "children": [
+                        {
+                          "tag": "use",
+                          "props": {
+                            "href": "#ic-download"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    "CSV"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "table-wrap"
+              },
+              "children": [
+                {
+                  "tag": "table",
+                  "props": {
+                    "className": "data-table"
+                  },
+                  "children": [
+                    {
+                      "tag": "thead",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "tr",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Konfigurasi"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Fase"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Mode"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "F1 pasangan"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Presisi"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Recall"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tbody",
+                      "props": {
+                        "id": "evalRows"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "table-toolbar"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "props": {
+                    "id": "evalCount"
+                  },
+                  "children": [
+                    "—"
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "props": {
+                    "className": "button-quiet",
+                    "id": "evalMore"
+                  },
+                  "children": [
+                    "Lihat lebih banyak"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "panel",
+        "style": {
+          "marginTop": "14px"
+        }
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {
+            "className": "panel-head"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {},
+              "children": [
+                {
+                  "tag": "h2",
+                  "props": {
+                    "className": "panel-title"
+                  },
+                  "children": [
+                    "Hasil Per Run"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "props": {
+                    "className": "panel-subtitle"
+                  },
+                  "children": [
+                    "Rincian eksperimen multi-seed dan ekspor seluruh hasil."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "id": "runArchive"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "panel",
+        "style": {
+          "marginTop": "14px"
+        }
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {
+            "className": "panel-head"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {},
+              "children": [
+                {
+                  "tag": "h2",
+                  "props": {
+                    "className": "panel-title"
+                  },
+                  "children": [
+                    "Confusion Matrix · 6 Aspek"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "props": {
+                    "className": "panel-subtitle"
+                  },
+                  "children": [
+                    "Hasil evaluasi IndoBERT mean-pool + EDA lengkap, sesuai berkas Drive 3."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "field",
+            "style": {
+              "maxWidth": "260px",
+              "margin": "16px 0"
+            }
+          },
+          "children": [
+            {
+              "tag": "label",
+              "props": {
+                "htmlFor": "cmSplit"
+              },
+              "children": [
+                "Jenis pengujian"
+              ]
+            },
+            {
+              "tag": "select",
+              "props": {
+                "id": "cmSplit"
+              },
+              "children": [
+                {
+                  "tag": "option",
+                  "props": {
+                    "value": "test_id"
+                  },
+                  "children": [
+                    "In-Domain · 184 ulasan"
+                  ]
+                },
+                {
+                  "tag": "option",
+                  "props": {
+                    "value": "test_ood"
+                  },
+                  "children": [
+                    "Out-of-Domain · 125 ulasan"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "id": "cmReport"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "panel",
+        "style": {
+          "marginTop": "14px"
+        }
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {
+            "className": "panel-head"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {},
+              "children": [
+                {
+                  "tag": "h2",
+                  "props": {
+                    "className": "panel-title"
+                  },
+                  "children": [
+                    "Classification Report · Hasil Penelitian"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "props": {
+                    "className": "panel-subtitle"
+                  },
+                  "children": [
+                    "Laporan per aspek yang tersedia di hasil_final, bukan estimasi dari metrik ringkasan."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "id": "researchReport"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "footer",
+      "props": {
+        "className": "footer page-footer"
+      },
+      "children": [
+        {
+          "tag": "span",
+          "props": {},
+          "children": [
+            "FinSight · Model Evaluation"
+          ]
+        },
+        {
+          "tag": "span",
+          "props": {},
+          "children": [
+            "Hasil evaluasi diperoleh dari rekap penelitian; matriks berasal dari eksperimen yang ditentukan."
+          ]
+        }
+      ]
+    }
+  ]
+}

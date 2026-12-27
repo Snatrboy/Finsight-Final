@@ -1,0 +1,29 @@
+{
+  "source": "Google Drive: tubes_ml_insiden_100k 3/absa/hasil_final",
+  "source_folder_id": "1mfXmmStLO6kiIawuWdCYIb3vsvnXlnvV",
+  "raw_reviews": 100000,
+  "clean_reviews": 68549,
+  "gold_labels": 1098,
+  "training_gold": 789,
+  "test_id": 184,
+  "test_ood": 125,
+  "research_configurations": 44,
+  "research_evaluations": 292,
+  "research_runs": 146,
+  "inference_models": 36,
+  "class_labels": [
+    "Tidak dibahas",
+    "Negatif",
+    "Netral",
+    "Positif"
+  ],
+  "aspects": [
+    "a_keamanan",
+    "a_dana",
+    "a_transaksi",
+    "a_blokir",
+    "a_akses",
+    "a_biaya"
+  ],
+  "notes": "Research metrics are aggregated by model + augmentation + split. Inference model artifacts are managed separately."
+}

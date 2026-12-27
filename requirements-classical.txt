@@ -1,0 +1,7 @@
+# Fallback for diagnosing memory or installation failures on free-tier clouds.
+# Enable FINSIGHT_ALLOWED_FAMILIES="lr,dt,majority" when using this profile.
+streamlit>=1.54,<2
+numpy>=1.26,<3
+scikit-learn==1.6.1
+joblib>=1.4,<2
+huggingface_hub>=1,<2

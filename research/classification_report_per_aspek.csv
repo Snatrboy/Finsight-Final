@@ -1,0 +1,85 @@
+﻿model,data,uji,aspek,kelas,presisi,recall,F1,support
+IndoBERT | mean-pool,data aug,test_id,Keamanan dan Penipuan,tidak dibahas,0.9747,0.9872,0.9809,156
+IndoBERT | mean-pool,data aug,test_id,Keamanan dan Penipuan,negatif,0.8,0.6667,0.7273,12
+IndoBERT | mean-pool,data aug,test_id,Keamanan dan Penipuan,netral,0.5,0.3333,0.4,6
+IndoBERT | mean-pool,data aug,test_id,Keamanan dan Penipuan,positif,0.6667,0.8,0.7273,10
+IndoBERT | mean-pool,data aug,test_id,Keamanan dan Penipuan,"macro avg (negatif, netral, positif)",0.6556,0.6,0.6182,28
+IndoBERT | mean-pool,data aug,test_id,Keamanan dan Penipuan,"weighted avg (negatif, netral, positif)",0.6881,0.6429,0.6571,28
+IndoBERT | mean-pool,data aug,test_id,Keamanan dan Penipuan,akurasi (4 kelas),,,0.9348,184
+IndoBERT | mean-pool,data aug,test_id,Dana dan Saldo,tidak dibahas,0.9615,0.974,0.9677,154
+IndoBERT | mean-pool,data aug,test_id,Dana dan Saldo,negatif,0.7407,0.8696,0.8,23
+IndoBERT | mean-pool,data aug,test_id,Dana dan Saldo,netral,0.0,0.0,0.0,5
+IndoBERT | mean-pool,data aug,test_id,Dana dan Saldo,positif,0.0,0.0,0.0,2
+IndoBERT | mean-pool,data aug,test_id,Dana dan Saldo,"macro avg (negatif, netral, positif)",0.2469,0.2899,0.2667,30
+IndoBERT | mean-pool,data aug,test_id,Dana dan Saldo,"weighted avg (negatif, netral, positif)",0.5679,0.6667,0.6133,30
+IndoBERT | mean-pool,data aug,test_id,Dana dan Saldo,akurasi (4 kelas),,,0.9239,184
+IndoBERT | mean-pool,data aug,test_id,Transaksi,tidak dibahas,0.8661,0.9322,0.898,118
+IndoBERT | mean-pool,data aug,test_id,Transaksi,negatif,0.7576,0.6757,0.7143,37
+IndoBERT | mean-pool,data aug,test_id,Transaksi,netral,0.0,0.0,0.0,10
+IndoBERT | mean-pool,data aug,test_id,Transaksi,positif,0.7826,0.9474,0.8571,19
+IndoBERT | mean-pool,data aug,test_id,Transaksi,"macro avg (negatif, netral, positif)",0.5134,0.541,0.5238,66
+IndoBERT | mean-pool,data aug,test_id,Transaksi,"weighted avg (negatif, netral, positif)",0.65,0.6515,0.6472,66
+IndoBERT | mean-pool,data aug,test_id,Transaksi,akurasi (4 kelas),,,0.8315,184
+IndoBERT | mean-pool,data aug,test_id,Verifikasi dan Pemblokiran,tidak dibahas,0.9809,0.9625,0.9716,160
+IndoBERT | mean-pool,data aug,test_id,Verifikasi dan Pemblokiran,negatif,0.6818,0.7895,0.7317,19
+IndoBERT | mean-pool,data aug,test_id,Verifikasi dan Pemblokiran,netral,0.5,0.5,0.5,4
+IndoBERT | mean-pool,data aug,test_id,Verifikasi dan Pemblokiran,positif,1.0,1.0,1.0,1
+IndoBERT | mean-pool,data aug,test_id,Verifikasi dan Pemblokiran,"macro avg (negatif, netral, positif)",0.7273,0.7632,0.7439,24
+IndoBERT | mean-pool,data aug,test_id,Verifikasi dan Pemblokiran,"weighted avg (negatif, netral, positif)",0.6648,0.75,0.7043,24
+IndoBERT | mean-pool,data aug,test_id,Verifikasi dan Pemblokiran,akurasi (4 kelas),,,0.9348,184
+IndoBERT | mean-pool,data aug,test_id,Akses dan Login,tidak dibahas,0.8692,0.876,0.8726,129
+IndoBERT | mean-pool,data aug,test_id,Akses dan Login,negatif,0.6792,0.72,0.699,50
+IndoBERT | mean-pool,data aug,test_id,Akses dan Login,netral,0.0,0.0,0.0,2
+IndoBERT | mean-pool,data aug,test_id,Akses dan Login,positif,0.0,0.0,0.0,3
+IndoBERT | mean-pool,data aug,test_id,Akses dan Login,"macro avg (negatif, netral, positif)",0.2264,0.24,0.233,55
+IndoBERT | mean-pool,data aug,test_id,Akses dan Login,"weighted avg (negatif, netral, positif)",0.6175,0.6545,0.6355,55
+IndoBERT | mean-pool,data aug,test_id,Akses dan Login,akurasi (4 kelas),,,0.8098,184
+IndoBERT | mean-pool,data aug,test_id,Biaya dan Limit,tidak dibahas,0.9758,0.9877,0.9817,163
+IndoBERT | mean-pool,data aug,test_id,Biaya dan Limit,negatif,0.8125,0.8667,0.8387,15
+IndoBERT | mean-pool,data aug,test_id,Biaya dan Limit,netral,0.0,0.0,0.0,2
+IndoBERT | mean-pool,data aug,test_id,Biaya dan Limit,positif,0.5,0.25,0.3333,4
+IndoBERT | mean-pool,data aug,test_id,Biaya dan Limit,"macro avg (negatif, netral, positif)",0.4375,0.3722,0.3907,21
+IndoBERT | mean-pool,data aug,test_id,Biaya dan Limit,"weighted avg (negatif, netral, positif)",0.6756,0.6667,0.6626,21
+IndoBERT | mean-pool,data aug,test_id,Biaya dan Limit,akurasi (4 kelas),,,0.9511,184
+IndoBERT | mean-pool,data aug,test_ood,Keamanan dan Penipuan,tidak dibahas,0.94,0.9307,0.9353,101
+IndoBERT | mean-pool,data aug,test_ood,Keamanan dan Penipuan,negatif,0.5,0.5385,0.5185,13
+IndoBERT | mean-pool,data aug,test_ood,Keamanan dan Penipuan,netral,1.0,0.25,0.4,4
+IndoBERT | mean-pool,data aug,test_ood,Keamanan dan Penipuan,positif,0.7,1.0,0.8235,7
+IndoBERT | mean-pool,data aug,test_ood,Keamanan dan Penipuan,"macro avg (negatif, netral, positif)",0.7333,0.5962,0.5807,24
+IndoBERT | mean-pool,data aug,test_ood,Keamanan dan Penipuan,"weighted avg (negatif, netral, positif)",0.6417,0.625,0.5877,24
+IndoBERT | mean-pool,data aug,test_ood,Keamanan dan Penipuan,akurasi (4 kelas),,,0.872,125
+IndoBERT | mean-pool,data aug,test_ood,Dana dan Saldo,tidak dibahas,0.91,0.9381,0.9239,97
+IndoBERT | mean-pool,data aug,test_ood,Dana dan Saldo,negatif,0.72,0.8182,0.766,22
+IndoBERT | mean-pool,data aug,test_ood,Dana dan Saldo,netral,0.0,0.0,0.0,3
+IndoBERT | mean-pool,data aug,test_ood,Dana dan Saldo,positif,0.0,0.0,0.0,3
+IndoBERT | mean-pool,data aug,test_ood,Dana dan Saldo,"macro avg (negatif, netral, positif)",0.24,0.2727,0.2553,28
+IndoBERT | mean-pool,data aug,test_ood,Dana dan Saldo,"weighted avg (negatif, netral, positif)",0.5657,0.6429,0.6018,28
+IndoBERT | mean-pool,data aug,test_ood,Dana dan Saldo,akurasi (4 kelas),,,0.872,125
+IndoBERT | mean-pool,data aug,test_ood,Transaksi,tidak dibahas,0.8478,0.9512,0.8966,82
+IndoBERT | mean-pool,data aug,test_ood,Transaksi,negatif,0.625,0.5882,0.6061,17
+IndoBERT | mean-pool,data aug,test_ood,Transaksi,netral,0.5,0.1429,0.2222,7
+IndoBERT | mean-pool,data aug,test_ood,Transaksi,positif,0.9333,0.7368,0.8235,19
+IndoBERT | mean-pool,data aug,test_ood,Transaksi,"macro avg (negatif, netral, positif)",0.6861,0.4893,0.5506,43
+IndoBERT | mean-pool,data aug,test_ood,Transaksi,"weighted avg (negatif, netral, positif)",0.7409,0.5814,0.6397,43
+IndoBERT | mean-pool,data aug,test_ood,Transaksi,akurasi (4 kelas),,,0.824,125
+IndoBERT | mean-pool,data aug,test_ood,Verifikasi dan Pemblokiran,tidak dibahas,0.9554,1.0,0.9772,107
+IndoBERT | mean-pool,data aug,test_ood,Verifikasi dan Pemblokiran,negatif,0.8462,0.7333,0.7857,15
+IndoBERT | mean-pool,data aug,test_ood,Verifikasi dan Pemblokiran,netral,0.0,0.0,0.0,3
+IndoBERT | mean-pool,data aug,test_ood,Verifikasi dan Pemblokiran,positif,0.0,0.0,0.0,0
+IndoBERT | mean-pool,data aug,test_ood,Verifikasi dan Pemblokiran,"macro avg (negatif, netral, positif)",0.2821,0.2444,0.2619,18
+IndoBERT | mean-pool,data aug,test_ood,Verifikasi dan Pemblokiran,"weighted avg (negatif, netral, positif)",0.7051,0.6111,0.6548,18
+IndoBERT | mean-pool,data aug,test_ood,Verifikasi dan Pemblokiran,akurasi (4 kelas),,,0.944,125
+IndoBERT | mean-pool,data aug,test_ood,Akses dan Login,tidak dibahas,0.9259,0.9434,0.9346,106
+IndoBERT | mean-pool,data aug,test_ood,Akses dan Login,negatif,0.7143,0.6667,0.6897,15
+IndoBERT | mean-pool,data aug,test_ood,Akses dan Login,netral,0.0,0.0,0.0,1
+IndoBERT | mean-pool,data aug,test_ood,Akses dan Login,positif,0.3333,0.3333,0.3333,3
+IndoBERT | mean-pool,data aug,test_ood,Akses dan Login,"macro avg (negatif, netral, positif)",0.3492,0.3333,0.341,19
+IndoBERT | mean-pool,data aug,test_ood,Akses dan Login,"weighted avg (negatif, netral, positif)",0.6165,0.5789,0.5971,19
+IndoBERT | mean-pool,data aug,test_ood,Akses dan Login,akurasi (4 kelas),,,0.888,125
+IndoBERT | mean-pool,data aug,test_ood,Biaya dan Limit,tidak dibahas,0.9815,0.9907,0.986,107
+IndoBERT | mean-pool,data aug,test_ood,Biaya dan Limit,negatif,0.625,1.0,0.7692,5
+IndoBERT | mean-pool,data aug,test_ood,Biaya dan Limit,netral,0.0,0.0,0.0,2
+IndoBERT | mean-pool,data aug,test_ood,Biaya dan Limit,positif,1.0,0.8182,0.9,11
+IndoBERT | mean-pool,data aug,test_ood,Biaya dan Limit,"macro avg (negatif, netral, positif)",0.5417,0.6061,0.5564,18
+IndoBERT | mean-pool,data aug,test_ood,Biaya dan Limit,"weighted avg (negatif, netral, positif)",0.7847,0.7778,0.7637,18
+IndoBERT | mean-pool,data aug,test_ood,Biaya dan Limit,akurasi (4 kelas),,,0.96,125

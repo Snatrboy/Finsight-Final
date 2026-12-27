@@ -1,0 +1,49 @@
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+# Node / build cache
+node_modules/
+dist/
+.vite/
+.npm/
+# Secrets / environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*token*.txt
+*.pem
+*.key
+# Raw/sensitive research material; publish only derived aggregate JSON/CSV
+raw_reviews.csv
+reviews_clean.csv
+label_seluruh_data_bersih.csv
+pseudo_label_*.csv
+dataset_gold_*.csv
+*.ipynb
+*.parquet
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+# OS/editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+# Debug/log/temporary
+*.log
+*.tmp
+*.bak
+# IMPORTANT: streamlit_build/finsight.js and finsight.css are committed after `npm run build:streamlit`

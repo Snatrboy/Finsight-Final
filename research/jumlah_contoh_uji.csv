@@ -1,0 +1,13 @@
+﻿uji,aspek,tidak dibahas,negatif,netral,positif
+test_id,Keamanan dan Penipuan,156,12,6,10
+test_id,Dana dan Saldo,154,23,5,2
+test_id,Transaksi,118,37,10,19
+test_id,Verifikasi dan Pemblokiran,160,19,4,1
+test_id,Akses dan Login,129,50,2,3
+test_id,Biaya dan Limit,163,15,2,4
+test_ood,Keamanan dan Penipuan,101,13,4,7
+test_ood,Dana dan Saldo,97,22,3,3
+test_ood,Transaksi,82,17,7,19
+test_ood,Verifikasi dan Pemblokiran,107,15,3,0
+test_ood,Akses dan Login,106,15,1,3
+test_ood,Biaya dan Limit,107,5,2,11

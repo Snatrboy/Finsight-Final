@@ -1,0 +1,422 @@
+[
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_id",
+    "kelas": "tidak dibahas",
+    "presisi": 0.9342,
+    "recall": 0.9364,
+    "F1": 0.9353,
+    "support": 880
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_id",
+    "kelas": "negatif",
+    "presisi": 0.5988,
+    "recall": 0.6218,
+    "F1": 0.6101,
+    "support": 156
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_id",
+    "kelas": "netral",
+    "presisi": 0.2778,
+    "recall": 0.1724,
+    "F1": 0.2128,
+    "support": 29
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_id",
+    "kelas": "positif",
+    "presisi": 0.4524,
+    "recall": 0.4872,
+    "F1": 0.4691,
+    "support": 39
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_id",
+    "kelas": "macro avg (negatif, netral, positif)",
+    "presisi": 0.443,
+    "recall": 0.4271,
+    "F1": 0.4307,
+    "support": 224
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_id",
+    "kelas": "weighted avg (negatif, netral, positif)",
+    "presisi": 0.5317,
+    "recall": 0.5402,
+    "F1": 0.5341,
+    "support": 224
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_id",
+    "kelas": "akurasi (4 kelas)",
+    "presisi": null,
+    "recall": null,
+    "F1": 0.856,
+    "support": 1104
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_ood",
+    "kelas": "tidak dibahas",
+    "presisi": 0.9144,
+    "recall": 0.9433,
+    "F1": 0.9286,
+    "support": 600
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_ood",
+    "kelas": "negatif",
+    "presisi": 0.5,
+    "recall": 0.4828,
+    "F1": 0.4912,
+    "support": 87
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_ood",
+    "kelas": "netral",
+    "presisi": 0.0909,
+    "recall": 0.05,
+    "F1": 0.0645,
+    "support": 20
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_ood",
+    "kelas": "positif",
+    "presisi": 0.5833,
+    "recall": 0.4884,
+    "F1": 0.5316,
+    "support": 43
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_ood",
+    "kelas": "macro avg (negatif, netral, positif)",
+    "presisi": 0.3914,
+    "recall": 0.3404,
+    "F1": 0.3625,
+    "support": 150
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_ood",
+    "kelas": "weighted avg (negatif, netral, positif)",
+    "presisi": 0.4693,
+    "recall": 0.4267,
+    "F1": 0.4459,
+    "support": 150
+  },
+  {
+    "model": "DT | N-gram (1-3 kata)",
+    "data": "data ori",
+    "uji": "test_ood",
+    "kelas": "akurasi (4 kelas)",
+    "presisi": null,
+    "recall": null,
+    "F1": 0.84,
+    "support": 750
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "tidak dibahas",
+    "presisi": 0.9361,
+    "recall": 0.933,
+    "F1": 0.9345,
+    "support": 880
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "negatif",
+    "presisi": 0.6768,
+    "recall": 0.7115,
+    "F1": 0.6938,
+    "support": 156
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "netral",
+    "presisi": 0.2941,
+    "recall": 0.1724,
+    "F1": 0.2174,
+    "support": 29
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "positif",
+    "presisi": 0.6304,
+    "recall": 0.7436,
+    "F1": 0.6824,
+    "support": 39
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "macro avg (negatif, netral, positif)",
+    "presisi": 0.5338,
+    "recall": 0.5425,
+    "F1": 0.5312,
+    "support": 224
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "weighted avg (negatif, netral, positif)",
+    "presisi": 0.6192,
+    "recall": 0.6473,
+    "F1": 0.6301,
+    "support": 224
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "akurasi (4 kelas)",
+    "presisi": null,
+    "recall": null,
+    "F1": 0.875,
+    "support": 1104
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "tidak dibahas",
+    "presisi": 0.9191,
+    "recall": 0.9283,
+    "F1": 0.9237,
+    "support": 600
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "negatif",
+    "presisi": 0.6044,
+    "recall": 0.6322,
+    "F1": 0.618,
+    "support": 87
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "netral",
+    "presisi": 0.2,
+    "recall": 0.05,
+    "F1": 0.08,
+    "support": 20
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "positif",
+    "presisi": 0.6458,
+    "recall": 0.7209,
+    "F1": 0.6813,
+    "support": 43
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "macro avg (negatif, netral, positif)",
+    "presisi": 0.4834,
+    "recall": 0.4677,
+    "F1": 0.4598,
+    "support": 150
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "weighted avg (negatif, netral, positif)",
+    "presisi": 0.5624,
+    "recall": 0.58,
+    "F1": 0.5644,
+    "support": 150
+  },
+  {
+    "model": "BiLSTM | FastText",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "akurasi (4 kelas)",
+    "presisi": null,
+    "recall": null,
+    "F1": 0.8587,
+    "support": 750
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "tidak dibahas",
+    "presisi": 0.9429,
+    "recall": 0.9568,
+    "F1": 0.9498,
+    "support": 880
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "negatif",
+    "presisi": 0.7267,
+    "recall": 0.75,
+    "F1": 0.7382,
+    "support": 156
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "netral",
+    "presisi": 0.4,
+    "recall": 0.1379,
+    "F1": 0.2051,
+    "support": 29
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "positif",
+    "presisi": 0.7,
+    "recall": 0.7179,
+    "F1": 0.7089,
+    "support": 39
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "macro avg (negatif, netral, positif)",
+    "presisi": 0.6089,
+    "recall": 0.5353,
+    "F1": 0.5507,
+    "support": 224
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "weighted avg (negatif, netral, positif)",
+    "presisi": 0.6798,
+    "recall": 0.6652,
+    "F1": 0.6641,
+    "support": 224
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_id",
+    "kelas": "akurasi (4 kelas)",
+    "presisi": null,
+    "recall": null,
+    "F1": 0.8976,
+    "support": 1104
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "tidak dibahas",
+    "presisi": 0.929,
+    "recall": 0.96,
+    "F1": 0.9443,
+    "support": 600
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "negatif",
+    "presisi": 0.6778,
+    "recall": 0.7011,
+    "F1": 0.6893,
+    "support": 87
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "netral",
+    "presisi": 0.6667,
+    "recall": 0.1,
+    "F1": 0.1739,
+    "support": 20
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "positif",
+    "presisi": 0.8378,
+    "recall": 0.7209,
+    "F1": 0.775,
+    "support": 43
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "macro avg (negatif, netral, positif)",
+    "presisi": 0.7274,
+    "recall": 0.5074,
+    "F1": 0.5461,
+    "support": 150
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "weighted avg (negatif, netral, positif)",
+    "presisi": 0.7222,
+    "recall": 0.6267,
+    "F1": 0.6451,
+    "support": 150
+  },
+  {
+    "model": "IndoBERT | mean-pool",
+    "data": "data aug",
+    "uji": "test_ood",
+    "kelas": "akurasi (4 kelas)",
+    "presisi": null,
+    "recall": null,
+    "F1": 0.8933,
+    "support": 750
+  }
+]

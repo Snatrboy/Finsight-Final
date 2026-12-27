@@ -1,0 +1,8 @@
+# Python 3.11 or 3.12. Full 36-model inference profile.
+streamlit>=1.54,<2
+numpy>=1.26,<3
+scikit-learn==1.6.1
+joblib>=1.4,<2
+huggingface_hub>=1,<2
+transformers==5.22.1
+torch==2.14.1

@@ -1,0 +1,22 @@
+{
+  "name": "finsight-absa-final",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "check:data": "node scripts/check-research.mjs && node scripts/check-structure.mjs",
+    "build:streamlit": "vite build --config vite.streamlit.config.js"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.1.0"
+  },
+  "description": "Aspect-based sentiment analysis research dashboard for Indonesian financial app reviews"
+}

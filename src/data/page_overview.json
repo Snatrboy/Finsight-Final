@@ -1,0 +1,1436 @@
+{
+  "tag": "main",
+  "props": {
+    "className": "main-content view-page",
+    "id": "overview"
+  },
+  "children": [
+    {
+      "tag": "section",
+      "props": {
+        "className": "hero"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {},
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "eyebrow"
+              },
+              "children": [
+                "Financial sentiment intelligence / research dashboard"
+              ]
+            },
+            {
+              "tag": "h1",
+              "props": {},
+              "children": [
+                "Overview Penelitian"
+              ]
+            },
+            {
+              "tag": "p",
+              "props": {},
+              "children": [
+                "Analisis sentimen berbasis aspek pada ulasan aplikasi keuangan digital Indonesia."
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "snapshot"
+          },
+          "children": [
+            {
+              "tag": "span",
+              "props": {
+                "className": "live"
+              },
+              "children": []
+            },
+            {
+              "tag": "span",
+              "props": {},
+              "children": [
+                {
+                  "tag": "b",
+                  "props": {},
+                  "children": [
+                    "Dataset penelitian"
+                  ]
+                },
+                " · Multi-seed"
+              ]
+            },
+            {
+              "tag": "svg",
+              "props": {
+                "className": "icon small"
+              },
+              "children": [
+                {
+                  "tag": "use",
+                  "props": {
+                    "href": "#ic-calendar"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "top-grid",
+        "aria-label": "Ringkasan utama"
+      },
+      "children": [
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel dataset-panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Ringkasan Dataset"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Total ulasan yang dikumpulkan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "props": {
+                    "className": "subtle-icon"
+                  },
+                  "children": [
+                    {
+                      "tag": "svg",
+                      "props": {
+                        "className": "icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "use",
+                          "props": {
+                            "href": "#ic-data"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "primary-number"
+              },
+              "children": [
+                "100.000"
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "caption"
+              },
+              "children": [
+                "Ulasan mentah dari 10 aplikasi keuangan digital."
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "dataset-progress-label"
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "props": {},
+                  "children": [
+                    "Data setelah cleaning"
+                  ]
+                },
+                {
+                  "tag": "strong",
+                  "props": {},
+                  "children": [
+                    "68.549 / 100.000"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "track",
+                "aria-label": "68,55 persen ulasan dipertahankan"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "track-fill",
+                    "style": {
+                      "width": "68.549%"
+                    }
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "dataset-bottom"
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "props": {
+                    "className": "mini-stat"
+                  },
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "props": {},
+                      "children": [
+                        "31.451"
+                      ]
+                    },
+                    {
+                      "tag": "small",
+                      "props": {},
+                      "children": [
+                        "Ulasan dibuang"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "props": {
+                    "className": "delta"
+                  },
+                  "children": [
+                    {
+                      "tag": "svg",
+                      "props": {
+                        "className": "icon tiny"
+                      },
+                      "children": [
+                        {
+                          "tag": "use",
+                          "props": {
+                            "href": "#ic-check"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    "68,55% dipertahankan"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "props": {
+            "className": "metric-grid",
+            "aria-label": "Statistik penelitian"
+          },
+          "children": [
+            {
+              "tag": "article",
+              "props": {
+                "className": "metric accent"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {
+                    "style": {
+                      "display": "flex",
+                      "justifyContent": "space-between",
+                      "gap": "5px",
+                      "alignItems": "start"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "metric-label"
+                      },
+                      "children": [
+                        "Gold Label"
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "metric-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-spark"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "metric-value"
+                      },
+                      "children": [
+                        "1.098"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "metric-note"
+                      },
+                      "children": [
+                        "Anotasi manual"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "article",
+              "props": {
+                "className": "metric"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {
+                    "style": {
+                      "display": "flex",
+                      "justifyContent": "space-between",
+                      "gap": "5px",
+                      "alignItems": "start"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "metric-label"
+                      },
+                      "children": [
+                        "Konfigurasi Model"
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "metric-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-chart"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "metric-value"
+                      },
+                      "children": [
+                        "36"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "metric-note"
+                      },
+                      "children": [
+                        "Fase A dan B"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "article",
+              "props": {
+                "className": "metric"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {
+                    "style": {
+                      "display": "flex",
+                      "justifyContent": "space-between",
+                      "gap": "5px",
+                      "alignItems": "start"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "metric-label"
+                      },
+                      "children": [
+                        "Aspek Analisis"
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "metric-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-layout"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "metric-value"
+                      },
+                      "children": [
+                        "06"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "metric-note"
+                      },
+                      "children": [
+                        "4 kelas tiap aspek"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "article",
+              "props": {
+                "className": "metric"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {
+                    "style": {
+                      "display": "flex",
+                      "justifyContent": "space-between",
+                      "gap": "5px",
+                      "alignItems": "start"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "metric-label"
+                      },
+                      "children": [
+                        "Aplikasi"
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "metric-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-data"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "metric-value"
+                      },
+                      "children": [
+                        "10"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "metric-note"
+                      },
+                      "children": [
+                        "8 ID · 2 OOD"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel sentiment-panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Distribusi Sentimen"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Hanya aspek yang dibahas"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "style": {
+                  "marginTop": "13px",
+                  "alignSelf": "flex-start"
+                },
+                "className": "segmented",
+                "aria-label": "Sumber label sentimen"
+              },
+              "children": [
+                {
+                  "tag": "button",
+                  "props": {
+                    "className": "active",
+                    "id": "sourceModel",
+                    "aria-pressed": "true"
+                  },
+                  "children": [
+                    "Model"
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "props": {
+                    "id": "sourceManual",
+                    "aria-pressed": "false"
+                  },
+                  "children": [
+                    "Manual"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "donut-area"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "donut",
+                    "id": "sentimentDonut",
+                    "role": "img",
+                    "aria-label": "Distribusi kelas sentimen"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "donut-core"
+                      },
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "props": {
+                            "id": "dominantPct"
+                          },
+                          "children": [
+                            "88,1%"
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "props": {},
+                          "children": [
+                            "Negatif"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "legend",
+                    "id": "sentimentLegend"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "sentiment-foot",
+                "id": "sentimentFoot"
+              },
+              "children": [
+                "Prediksi model; kelas “tidak dibahas” tidak termasuk grafik."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "middle-grid",
+        "aria-label": "Statistik per aspek dan per aplikasi"
+      },
+      "children": [
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel aspects-panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Topik yang Dibahas"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Porsi ulasan yang membahas tiap aspek"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "props": {
+                    "className": "subtle-icon"
+                  },
+                  "children": [
+                    {
+                      "tag": "svg",
+                      "props": {
+                        "className": "icon small"
+                      },
+                      "children": [
+                        {
+                          "tag": "use",
+                          "props": {
+                            "href": "#ic-chart"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "aspect-list",
+                "id": "aspectList"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "aspect-foot",
+                "id": "aspectFoot"
+              },
+              "children": [
+                "Pilih salah satu aspek untuk melihat jumlah ulasannya."
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel apps-panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "apps-top"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Ulasan per Aplikasi"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Jumlah ulasan bersih pada setiap aplikasi"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "filter-pills",
+                    "aria-label": "Filter kelompok aplikasi"
+                  },
+                  "children": [
+                    {
+                      "tag": "button",
+                      "props": {
+                        "className": "filter-pill active",
+                        "data-app-filter": "all",
+                        "aria-pressed": "true"
+                      },
+                      "children": [
+                        "Semua"
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "props": {
+                        "className": "filter-pill",
+                        "data-app-filter": "id",
+                        "aria-pressed": "false"
+                      },
+                      "children": [
+                        "ID"
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "props": {
+                        "className": "filter-pill",
+                        "data-app-filter": "ood",
+                        "aria-pressed": "false"
+                      },
+                      "children": [
+                        "OOD"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "apps-list",
+                "id": "appList"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "apps-note"
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "props": {
+                    "className": "mini-key gray"
+                  },
+                  "children": []
+                },
+                " Aplikasi latih & uji ",
+                {
+                  "tag": "span",
+                  "props": {
+                    "className": "mini-key",
+                    "style": {
+                      "marginLeft": "8px"
+                    }
+                  },
+                  "children": []
+                },
+                " Aplikasi baru (OOD)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "bottom-grid",
+        "aria-label": "Ringkasan metode dan performa"
+      },
+      "children": [
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel pipeline-panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Alur Pengolahan Data"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Dari pengumpulan hingga anotasi"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "pipeline"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "pipe-row"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "pipe-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-data"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "props": {
+                            "className": "pipe-name"
+                          },
+                          "children": [
+                            "Pengumpulan"
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "props": {
+                            "className": "pipe-desc"
+                          },
+                          "children": [
+                            "Data ulasan mentah"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "strong",
+                      "props": {
+                        "className": "pipe-number"
+                      },
+                      "children": [
+                        "100.000"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "pipe-line"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "pipe-row"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "pipe-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-filter"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "props": {
+                            "className": "pipe-name"
+                          },
+                          "children": [
+                            "Pembersihan"
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "props": {
+                            "className": "pipe-desc"
+                          },
+                          "children": [
+                            "Data siap analisis"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "strong",
+                      "props": {
+                        "className": "pipe-number"
+                      },
+                      "children": [
+                        "68.549"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "pipe-line"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "pipe-row"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "pipe-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-check"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "div",
+                          "props": {
+                            "className": "pipe-name"
+                          },
+                          "children": [
+                            "Gold Label"
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "props": {
+                            "className": "pipe-desc"
+                          },
+                          "children": [
+                            "Anotasi manusia"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "strong",
+                      "props": {
+                        "className": "pipe-number"
+                      },
+                      "children": [
+                        "1.098"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "method-note"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "props": {},
+                  "children": [
+                    "Catatan penelitian."
+                  ]
+                },
+                " Dataset memuat label manual dan hasil prediksi model. Angka distribusi tidak seluruhnya berasal dari anotasi manusia."
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel ranking-panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Model dengan Performa Terbaik"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Peringkat berdasarkan F1 pasangan pada data pengujian"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "ranking-actions"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "segmented"
+                      },
+                      "children": [
+                        {
+                          "tag": "button",
+                          "props": {
+                            "className": "active",
+                            "data-model-split": "ood",
+                            "aria-pressed": "true"
+                          },
+                          "children": [
+                            "OOD"
+                          ]
+                        },
+                        {
+                          "tag": "button",
+                          "props": {
+                            "data-model-split": "id",
+                            "aria-pressed": "false"
+                          },
+                          "children": [
+                            "ID"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "button",
+                      "props": {
+                        "className": "outline-button",
+                        "id": "downloadReport",
+                        "title": "Unduh CSV model teratas"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon tiny"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-download"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "props": {},
+                          "children": [
+                            "CSV"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "ranking-header"
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "props": {},
+                  "children": [
+                    "#"
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "props": {},
+                  "children": [
+                    "Konfigurasi"
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "props": {},
+                  "children": [
+                    "Fase"
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "props": {
+                    "className": "f1bar-head"
+                  },
+                  "children": [
+                    "F1 pasangan"
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "props": {
+                    "style": {
+                      "textAlign": "right"
+                    }
+                  },
+                  "children": [
+                    "Skor"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "id": "rankingRows"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "ranking-foot"
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "props": {},
+                  "children": [
+                    "Rerata hasil eksperimen pada gold test set."
+                  ]
+                },
+                {
+                  "tag": "strong",
+                  "props": {
+                    "id": "rankFirst"
+                  },
+                  "children": [
+                    "F1 terbaik: 0,722"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "footer",
+      "props": {
+        "className": "footer"
+      },
+      "children": [
+        {
+          "tag": "span",
+          "props": {},
+          "children": [
+            "FinSight ABSA · Research analytics & inference"
+          ]
+        },
+        {
+          "tag": "span",
+          "props": {},
+          "children": [
+            "Data: ",
+            {
+              "tag": "a",
+              "props": {
+                "href": "https://github.com/Snatrboy/Finsight-2.0",
+                "target": "_blank",
+                "rel": "noopener noreferrer"
+              },
+              "children": [
+                "Repository penelitian"
+              ]
+            },
+            " · 6 halaman · Prediksi diproses oleh Streamlit saat model tersedia"
+          ]
+        }
+      ]
+    }
+  ]
+}

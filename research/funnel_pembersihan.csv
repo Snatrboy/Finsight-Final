@@ -1,0 +1,5 @@
+﻿,tahap,jumlah,dibuang,persen_dari_mentah
+0,Data mentah,100000,0,100.0
+1,Buang ulasan < 3 kata,71297,28703,71.3
+2,Buang duplikat persis,68693,2604,68.7
+3,Buang hampir-duplikat (>= 80%),68549,144,68.5

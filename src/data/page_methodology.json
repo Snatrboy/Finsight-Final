@@ -1,0 +1,1181 @@
+{
+  "tag": "main",
+  "props": {
+    "className": "main-content view-page",
+    "id": "methodology",
+    "hidden": true
+  },
+  "children": [
+    {
+      "tag": "section",
+      "props": {
+        "className": "hero"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "props": {},
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "eyebrow"
+              },
+              "children": [
+                "Research / Methodology"
+              ]
+            },
+            {
+              "tag": "h1",
+              "props": {},
+              "children": [
+                "Metodologi Penelitian"
+              ]
+            },
+            {
+              "tag": "p",
+              "props": {},
+              "children": [
+                "Dari scraping hingga evaluasi dan inferensi pada enam aspek aplikasi keuangan."
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "props": {
+            "className": "pill"
+          },
+          "children": [
+            {
+              "tag": "i",
+              "props": {},
+              "children": []
+            },
+            "ABSA · 44 konfigurasi penelitian"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "mod-grid a35"
+      },
+      "children": [
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Pipeline Penelitian"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Alur eksperimen sesuai implementasi FinSight."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "timeline"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "timeline-step"
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "badge-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-data"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "Pengumpulan ulasan"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "props": {},
+                          "children": [
+                            "Scraping sepuluh aplikasi keuangan digital Indonesia."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "right"
+                      },
+                      "children": [
+                        "100.000"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "timeline-step"
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "badge-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-filter"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "Cleaning dan normalisasi"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "props": {},
+                          "children": [
+                            "Pembersihan data, pemrosesan teks dan penghapusan duplikasi."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "right"
+                      },
+                      "children": [
+                        "68.549"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "timeline-step"
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "badge-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-check"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "Anotasi gold"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "props": {},
+                          "children": [
+                            "Label manual aspek dan sentimen, dengan pembagian train dan test."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "right"
+                      },
+                      "children": [
+                        "1.098"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "timeline-step"
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "badge-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-spark"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "Pelatihan dan pseudo-label"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "props": {},
+                          "children": [
+                            "Fase A menggunakan data gold; Fase B memanfaatkan gold dan pseudo-label."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "right"
+                      },
+                      "children": [
+                        "36 model inferensi"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "timeline-step"
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "badge-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-chart"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "Evaluasi ID/OOD"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "props": {},
+                          "children": [
+                            "Performa F1 pasangan, presisi, recall, dan confusion matrix."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "right"
+                      },
+                      "children": [
+                        "2 split"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "timeline-step"
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "badge-icon"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "props": {
+                            "className": "icon small"
+                          },
+                          "children": [
+                            {
+                              "tag": "use",
+                              "props": {
+                                "href": "#ic-arrow"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "Inferensi dan deployment"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "props": {},
+                          "children": [
+                            "Artefak model tersimpan pada repository privat dan dimuat sesuai pilihan."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {
+                        "className": "right"
+                      },
+                      "children": [
+                        "6 × 4"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Desain Eksperimen"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Perbedaan dua fase pada studi ABSA ini."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "stack",
+                "style": {
+                  "marginTop": "17px"
+                }
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "phase-box"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "phase-label"
+                      },
+                      "children": [
+                        "Fase A / Supervised"
+                      ]
+                    },
+                    {
+                      "tag": "h3",
+                      "props": {},
+                      "children": [
+                        "Gold label"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Model dilatih menggunakan label gold. Dibandingkan pada data uji In-Domain dan Out-of-Domain."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "phase-box"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "phase-label"
+                      },
+                      "children": [
+                        "Fase B / Semi-supervised"
+                      ]
+                    },
+                    {
+                      "tag": "h3",
+                      "props": {},
+                      "children": [
+                        "Gold + pseudo-label"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Menambah data pseudo-label ke proses pelatihan dengan variasi konfigurasi dan augmentasi tertentu."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "status-note"
+                  },
+                  "children": [
+                    {
+                      "tag": "svg",
+                      "props": {
+                        "className": "icon small"
+                      },
+                      "children": [
+                        {
+                          "tag": "use",
+                          "props": {
+                            "href": "#ic-info"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "F1 pasangan"
+                          ]
+                        },
+                        " merupakan metrik utama kecocokan aspek sekaligus polaritas. Akurasi saja bisa menyesatkan ketika kelas tidak dibahas mendominasi."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "mod-grid a35"
+      },
+      "children": [
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Enam Aspek ABSA"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Satu ulasan memiliki enam target klasifikasi."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "aspects-mini",
+                "id": "methodAspectCards",
+                "style": {
+                  "marginTop": "18px"
+                }
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-foot"
+              },
+              "children": [
+                "Setiap aspek memiliki kelas 0: Tidak dibahas; 1: Negatif; 2: Netral; 3: Positif."
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Registry Konfigurasi"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "44 konfigurasi penelitian yang tercatat di manifest penelitian."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "field",
+                    "style": {
+                      "minWidth": "150px"
+                    }
+                  },
+                  "children": [
+                    {
+                      "tag": "select",
+                      "props": {
+                        "id": "methodFamily",
+                        "aria-label": "Filter family model"
+                      },
+                      "children": [
+                        {
+                          "tag": "option",
+                          "props": {
+                            "value": "all"
+                          },
+                          "children": [
+                            "Semua keluarga"
+                          ]
+                        },
+                        {
+                          "tag": "option",
+                          "props": {
+                            "value": "majority"
+                          },
+                          "children": [
+                            "Majority"
+                          ]
+                        },
+                        {
+                          "tag": "option",
+                          "props": {
+                            "value": "lr"
+                          },
+                          "children": [
+                            "LogReg"
+                          ]
+                        },
+                        {
+                          "tag": "option",
+                          "props": {
+                            "value": "dt"
+                          },
+                          "children": [
+                            "Decision Tree"
+                          ]
+                        },
+                        {
+                          "tag": "option",
+                          "props": {
+                            "value": "lstm"
+                          },
+                          "children": [
+                            "BiLSTM"
+                          ]
+                        },
+                        {
+                          "tag": "option",
+                          "props": {
+                            "value": "bert"
+                          },
+                          "children": [
+                            "Transformer"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "table-wrap"
+              },
+              "children": [
+                {
+                  "tag": "table",
+                  "props": {
+                    "className": "data-table"
+                  },
+                  "children": [
+                    {
+                      "tag": "thead",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "tr",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Model"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Fase"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "Mode"
+                              ]
+                            },
+                            {
+                              "tag": "th",
+                              "props": {},
+                              "children": [
+                                "ID artefak"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tbody",
+                      "props": {
+                        "id": "methodModels"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "table-toolbar"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "props": {
+                    "id": "methodCount"
+                  },
+                  "children": [
+                    "—"
+                  ]
+                },
+                {
+                  "tag": "button",
+                  "props": {
+                    "className": "button-quiet",
+                    "id": "methodMore"
+                  },
+                  "children": [
+                    "Lihat lebih banyak"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "props": {
+        "className": "mod-grid a35"
+      },
+      "children": [
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Pembagian Data"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Ringkasan dari data scraping dan gold label."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "definition"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "props": {},
+                      "children": [
+                        "100.000 ulasan"
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {},
+                      "children": [
+                        "Dataset awal dari proses pengumpulan."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "props": {},
+                      "children": [
+                        "68.549 ulasan"
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {},
+                      "children": [
+                        "Dataset setelah proses cleaning."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "props": {},
+                      "children": [
+                        "176 uji ID"
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {},
+                      "children": [
+                        "Uji pada aplikasi yang digunakan untuk pengembangan."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "props": {},
+                      "children": [
+                        "119 uji OOD"
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "props": {},
+                      "children": [
+                        "Uji pada aplikasi baru yang tidak digunakan saat pelatihan."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "article",
+          "props": {
+            "className": "panel"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "props": {
+                "className": "panel-head"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "props": {},
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "props": {
+                        "className": "panel-title"
+                      },
+                      "children": [
+                        "Sumber dan Validasi"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "props": {
+                        "className": "panel-subtitle"
+                      },
+                      "children": [
+                        "Referensi kode dan artefak penelitian."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "props": {
+                "className": "doc-intro"
+              },
+              "children": [
+                "Metrik dashboard dan confusion matrix bersumber dari ekspor hasil penelitian. Hasil penelitian dan pilihan model inferensi tersedia di modul terpisah."
+              ]
+            },
+            {
+              "tag": "div",
+              "props": {
+                "className": "stack",
+                "style": {
+                  "marginTop": "15px"
+                }
+              },
+              "children": [
+                {
+                  "tag": "a",
+                  "props": {
+                    "className": "button-quiet",
+                    "href": "https://github.com/Snatrboy/Finsight-2.0",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer"
+                  },
+                  "children": [
+                    "Buka repository penelitian ",
+                    {
+                      "tag": "svg",
+                      "props": {
+                        "className": "icon small"
+                      },
+                      "children": [
+                        {
+                          "tag": "use",
+                          "props": {
+                            "href": "#ic-arrow"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "props": {
+                    "className": "status-note"
+                  },
+                  "children": [
+                    {
+                      "tag": "svg",
+                      "props": {
+                        "className": "icon small"
+                      },
+                      "children": [
+                        {
+                          "tag": "use",
+                          "props": {
+                            "href": "#ic-check"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {},
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "Model dan dataset mentah tidak disertakan."
+                          ]
+                        },
+                        " Aplikasi menampilkan hasil agregat, metrik eksperimen, serta metadata konfigurasi. Data mentah tidak dipublikasikan melalui dashboard."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "footer",
+      "props": {
+        "className": "footer page-footer"
+      },
+      "children": [
+        {
+          "tag": "span",
+          "props": {},
+          "children": [
+            "FinSight · Research Methodology"
+          ]
+        },
+        {
+          "tag": "span",
+          "props": {},
+          "children": [
+            "Desain menyajikan dokumen penelitian, bukan melatih ulang model."
+          ]
+        }
+      ]
+    }
+  ]
+}

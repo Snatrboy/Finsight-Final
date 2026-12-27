@@ -1,0 +1,1223 @@
+{
+  "sprite": {
+    "tag": "svg",
+    "props": {
+      "xmlns": "http://www.w3.org/2000/svg",
+      "width": "0",
+      "height": "0",
+      "style": {
+        "position": "absolute",
+        "overflow": "hidden"
+      },
+      "aria-hidden": "true"
+    },
+    "children": [
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-search",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "circle",
+            "props": {
+              "cx": "10.8",
+              "cy": "10.8",
+              "r": "6.8"
+            },
+            "children": []
+          },
+          {
+            "tag": "path",
+            "props": {
+              "d": "m16 16 5 5"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-sun",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "circle",
+            "props": {
+              "cx": "12",
+              "cy": "12",
+              "r": "4"
+            },
+            "children": []
+          },
+          {
+            "tag": "path",
+            "props": {
+              "d": "M12 2v2m0 16v2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M2 12h2m16 0h2M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-moon",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "M20.5 15.8A8.7 8.7 0 0 1 8.2 3.5 8.8 8.8 0 1 0 20.5 15.8Z"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-layout",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "rect",
+            "props": {
+              "x": "3",
+              "y": "3",
+              "width": "8",
+              "height": "8",
+              "rx": "2"
+            },
+            "children": []
+          },
+          {
+            "tag": "rect",
+            "props": {
+              "x": "13",
+              "y": "3",
+              "width": "8",
+              "height": "8",
+              "rx": "2"
+            },
+            "children": []
+          },
+          {
+            "tag": "rect",
+            "props": {
+              "x": "3",
+              "y": "13",
+              "width": "8",
+              "height": "8",
+              "rx": "2"
+            },
+            "children": []
+          },
+          {
+            "tag": "rect",
+            "props": {
+              "x": "13",
+              "y": "13",
+              "width": "8",
+              "height": "8",
+              "rx": "2"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-chart",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "M4 20V10m5 10V4m5 16v-7m5 7V7M2 20h20"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-data",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "ellipse",
+            "props": {
+              "cx": "12",
+              "cy": "5",
+              "rx": "8",
+              "ry": "3"
+            },
+            "children": []
+          },
+          {
+            "tag": "path",
+            "props": {
+              "d": "M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-file",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-info",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "circle",
+            "props": {
+              "cx": "12",
+              "cy": "12",
+              "r": "9"
+            },
+            "children": []
+          },
+          {
+            "tag": "path",
+            "props": {
+              "d": "M12 11v6M12 7.5h.01"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-settings",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "M9.3 3h5.4l.7 2.1 1.8 1 2.2-.4 2.6 4.6-1.5 1.7v2l1.5 1.7-2.6 4.6-2.2-.4-1.8 1-.7 2.1H9.3l-.7-2.1-1.8-1-2.2.4L2 15.7 3.5 14v-2L2 10.3l2.6-4.6 2.2.4 1.8-1L9.3 3Z"
+            },
+            "children": []
+          },
+          {
+            "tag": "circle",
+            "props": {
+              "cx": "12",
+              "cy": "13",
+              "r": "3"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-arrow",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "m5 12 14 0m-6-6 6 6-6 6"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-up",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "m7 15 5-5 5 5M12 10v11M5 4h14"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-download",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "M12 3v13m-4-4 4 4 4-4M4 18v3h16v-3"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-calendar",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "rect",
+            "props": {
+              "x": "3",
+              "y": "5",
+              "width": "18",
+              "height": "16",
+              "rx": "2"
+            },
+            "children": []
+          },
+          {
+            "tag": "path",
+            "props": {
+              "d": "M7 3v4m10-4v4M3 10h18"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-spark",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2L12 2Z"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-arrowup",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "M6 18 18 6M7 6h11v11"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-check",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "m5 12 4 4L19 6"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-menu",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "M4 6h16M4 12h16M4 18h16"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-close",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "M5 5l14 14M19 5 5 19"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "symbol",
+        "props": {
+          "id": "ic-filter",
+          "viewBox": "0 0 24 24"
+        },
+        "children": [
+          {
+            "tag": "path",
+            "props": {
+              "d": "M3 6h18M6 12h12M10 18h4"
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "header": {
+    "tag": "header",
+    "props": {
+      "className": "topbar"
+    },
+    "children": [
+      {
+        "tag": "a",
+        "props": {
+          "className": "brand",
+          "href": "#overview",
+          "aria-label": "FinSight halaman utama"
+        },
+        "children": [
+          {
+            "tag": "span",
+            "props": {
+              "className": "brand-mark"
+            },
+            "children": [
+              {
+                "tag": "svg",
+                "props": {
+                  "fill": "none",
+                  "aria-hidden": "true",
+                  "viewBox": "0 0 24 24"
+                },
+                "children": [
+                  {
+                    "tag": "path",
+                    "props": {
+                      "d": "M5 18V6h11M5 12h10M12 17l3-3 3 2 3-5",
+                      "stroke": "white",
+                      "stroke-width": "2.4",
+                      "stroke-linecap": "round",
+                      "stroke-linejoin": "round"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "span",
+            "props": {},
+            "children": [
+              "FinSight"
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "nav",
+        "props": {
+          "className": "topnav",
+          "aria-label": "Navigasi utama"
+        },
+        "children": [
+          {
+            "tag": "button",
+            "props": {
+              "className": "active",
+              "data-view": "overview",
+              "aria-current": "page"
+            },
+            "children": [
+              "Overview"
+            ]
+          },
+          {
+            "tag": "button",
+            "props": {
+              "data-view": "prediction"
+            },
+            "children": [
+              "Prediction"
+            ]
+          },
+          {
+            "tag": "button",
+            "props": {
+              "data-view": "batch"
+            },
+            "children": [
+              "Batch"
+            ]
+          },
+          {
+            "tag": "button",
+            "props": {
+              "data-view": "evaluation"
+            },
+            "children": [
+              "Evaluation"
+            ]
+          },
+          {
+            "tag": "button",
+            "props": {
+              "data-view": "dataset"
+            },
+            "children": [
+              "Dataset"
+            ]
+          },
+          {
+            "tag": "button",
+            "props": {
+              "data-view": "methodology"
+            },
+            "children": [
+              "Methodology"
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "props": {
+          "className": "header-right"
+        },
+        "children": [
+          {
+            "tag": "button",
+            "props": {
+              "className": "top-icon mobile-top-theme",
+              "id": "mobileTopTheme",
+              "style": {
+                "display": "none"
+              },
+              "title": "Ganti tema",
+              "aria-label": "Ganti tema"
+            },
+            "children": [
+              {
+                "tag": "svg",
+                "props": {
+                  "className": "icon small",
+                  "id": "mobileTopThemeIcon"
+                },
+                "children": [
+                  {
+                    "tag": "use",
+                    "props": {
+                      "href": "#ic-sun"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "button",
+            "props": {
+              "className": "top-icon",
+              "id": "openSearch",
+              "title": "Cari aplikasi atau model",
+              "aria-label": "Cari aplikasi atau model"
+            },
+            "children": [
+              {
+                "tag": "svg",
+                "props": {
+                  "className": "icon"
+                },
+                "children": [
+                  {
+                    "tag": "use",
+                    "props": {
+                      "href": "#ic-search"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "button",
+            "props": {
+              "className": "top-icon",
+              "id": "openHelp",
+              "title": "Tentang preview",
+              "aria-label": "Tentang preview"
+            },
+            "children": [
+              {
+                "tag": "svg",
+                "props": {
+                  "className": "icon"
+                },
+                "children": [
+                  {
+                    "tag": "use",
+                    "props": {
+                      "href": "#ic-info"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "props": {
+              "className": "account",
+              "aria-label": "FinSight Research Workspace"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "props": {
+                  "className": "avatar"
+                },
+                "children": [
+                  "FS"
+                ]
+              },
+              {
+                "tag": "div",
+                "props": {
+                  "className": "account-text"
+                },
+                "children": [
+                  {
+                    "tag": "strong",
+                    "props": {},
+                    "children": [
+                      "FinSight Research"
+                    ]
+                  },
+                  {
+                    "tag": "span",
+                    "props": {},
+                    "children": [
+                      "ABSA Workspace"
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "svg",
+                "props": {
+                  "className": "icon tiny",
+                  "style": {
+                    "color": "#93938e"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "use",
+                    "props": {
+                      "href": "#ic-arrow"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rail": {
+    "tag": "aside",
+    "props": {
+      "className": "rail",
+      "aria-label": "Akses cepat"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "props": {
+          "className": "rail-top"
+        },
+        "children": [
+          {
+            "tag": "button",
+            "props": {
+              "className": "rail-btn",
+              "id": "themeButton",
+              "title": "Ganti tema terang/gelap",
+              "aria-label": "Ganti tema"
+            },
+            "children": [
+              {
+                "tag": "svg",
+                "props": {
+                  "className": "icon",
+                  "id": "themeIcon"
+                },
+                "children": [
+                  {
+                    "tag": "use",
+                    "props": {
+                      "href": "#ic-sun"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "button",
+            "props": {
+              "className": "rail-btn",
+              "data-upcoming": "Notifikasi",
+              "title": "Notifikasi",
+              "aria-label": "Notifikasi"
+            },
+            "children": [
+              {
+                "tag": "svg",
+                "props": {
+                  "className": "icon"
+                },
+                "children": [
+                  {
+                    "tag": "use",
+                    "props": {
+                      "href": "#ic-calendar"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "props": {
+          "className": "rail-divider"
+        },
+        "children": []
+      },
+      {
+        "tag": "button",
+        "props": {
+          "className": "rail-btn active",
+          "data-view": "overview",
+          "title": "Overview",
+          "aria-label": "Overview",
+          "aria-current": "page"
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-layout"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "button",
+        "props": {
+          "className": "rail-btn",
+          "data-view": "evaluation",
+          "title": "Performa Model",
+          "aria-label": "Performa Model"
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-chart"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "button",
+        "props": {
+          "className": "rail-btn",
+          "data-view": "dataset",
+          "title": "Eksplorasi Dataset",
+          "aria-label": "Eksplorasi Dataset"
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-data"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "button",
+        "props": {
+          "className": "rail-btn",
+          "data-view": "methodology",
+          "title": "Metodologi",
+          "aria-label": "Metodologi"
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-file"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "props": {
+          "className": "rail-end"
+        },
+        "children": [
+          {
+            "tag": "button",
+            "props": {
+              "className": "rail-btn",
+              "id": "sidebarHelp",
+              "title": "Keterangan data",
+              "aria-label": "Keterangan data"
+            },
+            "children": [
+              {
+                "tag": "svg",
+                "props": {
+                  "className": "icon"
+                },
+                "children": [
+                  {
+                    "tag": "use",
+                    "props": {
+                      "href": "#ic-info"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "button",
+            "props": {
+              "className": "rail-btn",
+              "data-upcoming": "Pengaturan",
+              "title": "Pengaturan",
+              "aria-label": "Pengaturan"
+            },
+            "children": [
+              {
+                "tag": "svg",
+                "props": {
+                  "className": "icon"
+                },
+                "children": [
+                  {
+                    "tag": "use",
+                    "props": {
+                      "href": "#ic-settings"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "mobileActions": {
+    "tag": "nav",
+    "props": {
+      "className": "mobile-actions",
+      "aria-label": "Navigasi mobile"
+    },
+    "children": [
+      {
+        "tag": "button",
+        "props": {
+          "className": "active",
+          "data-view": "overview",
+          "aria-label": "Overview"
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-layout"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "button",
+        "props": {
+          "data-view": "prediction",
+          "aria-label": "Prediksi"
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-spark"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "button",
+        "props": {
+          "data-view": "evaluation",
+          "aria-label": "Evaluasi"
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-chart"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "button",
+        "props": {
+          "data-view": "dataset",
+          "aria-label": "Dataset"
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-data"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "button",
+        "props": {
+          "data-view": "batch",
+          "aria-label": "Prediksi Batch"
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-file"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "button",
+        "props": {
+          "data-view": "methodology",
+          "aria-label": "Metodologi"
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-info"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "button",
+        "props": {
+          "id": "mobileTheme",
+          "aria-label": "Ganti tema",
+          "style": {
+            "display": "none"
+          }
+        },
+        "children": [
+          {
+            "tag": "svg",
+            "props": {
+              "className": "icon"
+            },
+            "children": [
+              {
+                "tag": "use",
+                "props": {
+                  "href": "#ic-sun"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "toast": {
+    "tag": "div",
+    "props": {
+      "className": "toast",
+      "role": "status",
+      "id": "toast"
+    },
+    "children": []
+  },
+  "searchOverlay": {
+    "tag": "div",
+    "props": {
+      "className": "search-overlay",
+      "id": "searchOverlay",
+      "role": "dialog",
+      "aria-modal": "true",
+      "aria-label": "Cari aplikasi atau model"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "props": {
+          "className": "search-modal"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "props": {
+              "className": "search-bar"
+            },
+            "children": [
+              {
+                "tag": "svg",
+                "props": {
+                  "className": "icon"
+                },
+                "children": [
+                  {
+                    "tag": "use",
+                    "props": {
+                      "href": "#ic-search"
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "input",
+                "props": {
+                  "id": "searchInput",
+                  "type": "search",
+                  "autocomplete": "off",
+                  "placeholder": "Cari aplikasi atau konfigurasi model…",
+                  "aria-label": "Kata kunci pencarian"
+                },
+                "children": []
+              },
+              {
+                "tag": "button",
+                "props": {
+                  "className": "top-icon",
+                  "id": "closeSearch",
+                  "aria-label": "Tutup pencarian",
+                  "style": {
+                    "width": "25px",
+                    "height": "25px"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "svg",
+                    "props": {
+                      "className": "icon small"
+                    },
+                    "children": [
+                      {
+                        "tag": "use",
+                        "props": {
+                          "href": "#ic-close"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "props": {
+              "className": "search-results",
+              "id": "searchResults"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "props": {
+                  "className": "search-hint"
+                },
+                "children": [
+                  "Ketik nama aplikasi atau model untuk mencari pada data penelitian."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pageIds": [
+    "overview",
+    "prediction",
+    "batch",
+    "evaluation",
+    "dataset",
+    "methodology"
+  ]
+}
