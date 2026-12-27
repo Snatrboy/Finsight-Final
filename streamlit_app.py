@@ -1,6 +1,12 @@
 """FinSight ABSA Final — one Streamlit app hosting the original six-page React UI."""
 from pathlib import Path
 from collections import deque
+import os
+
+# Shared CPU hosting: avoid a large thread pool per math library.
+# These must be configured before model/NumPy/PyTorch imports.
+for _variable in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
+    os.environ.setdefault(_variable, "2")
 
 import streamlit as st
 from finsight_server import available_models, max_batch, process_action, setting

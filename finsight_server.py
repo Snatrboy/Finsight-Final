@@ -9,6 +9,8 @@ import json
 import os
 import re
 import time
+import logging
+import threading
 from collections import deque
 from pathlib import Path
 
@@ -19,6 +21,42 @@ MODELS = {m["artifact_id"]: m for m in REGISTRY}
 CLASSES = ("Tidak dibahas", "Negatif", "Netral", "Positif")
 MODEL_ID_PATTERN = re.compile(r"^[0-9a-f]{16}$")
 MAX_TEXT_LENGTH = 5_000
+LOGGER = logging.getLogger("finsight.performance")
+
+# Shared process-wide protection: preserve all 36 models but execute only one
+# prediction at a time. Static pages are not blocked by this semaphore.
+INFERENCE_SLOT = threading.BoundedSemaphore(1)
+GLOBAL_RATE_LOCK = threading.Lock()
+GLOBAL_REQUESTS = deque()
+
+
+def global_rate_limit() -> None:
+    # This guards cumulative visitor load, unlike the original per-session limit.
+    # Count inferencing requests, not simple viewing of the dashboard.
+    try:
+        limit = max(1, min(120, int(setting("FINSIGHT_GLOBAL_REQUESTS_PER_MIN", "16"))))
+    except ValueError:
+        limit = 16
+    with GLOBAL_RATE_LOCK:
+        now = time.monotonic()
+        while GLOBAL_REQUESTS and GLOBAL_REQUESTS[0] <= now - 60:
+            GLOBAL_REQUESTS.popleft()
+        if len(GLOBAL_REQUESTS) >= limit:
+            raise UserFacingError("Server sedang ramai. Silakan coba kembali beberapa saat.")
+        GLOBAL_REQUESTS.append(now)
+
+
+def inference_chunk(family: str) -> int:
+    # Retain the user-facing batch limit (20 by default). Use smaller forward
+    # passes for transformer models and larger ones for cheap classical models.
+    default = 2 if family == "bert" else (4 if family == "lstm" else 20)
+    name = "FINSIGHT_NEURAL_CHUNK" if family in {"bert", "lstm"} else "FINSIGHT_CLASSICAL_CHUNK"
+    try:
+        requested = int(setting(name, str(default)))
+    except ValueError:
+        requested = default
+    return max(1, min(20, requested))
+
 
 
 class UserFacingError(Exception):
@@ -126,7 +164,7 @@ def infer_action(action: dict) -> dict:
         raise UserFacingError("Ada ulasan kosong setelah normalisasi.")
     # Keep per-forward-pass memory modest, especially for BERT.
     matrices = []
-    chunk_size = 4 if model["family"] in {"bert", "lstm"} else 8
+    chunk_size = inference_chunk(model["family"])
     for start in range(0, len(texts), chunk_size):
         matrices.append(predict(model, texts[start:start + chunk_size], CONNECTION, token or None))
     raw = np.concatenate(matrices, axis=0)
@@ -181,7 +219,25 @@ def process_action(action: object, prior_requests: deque | None = None) -> dict:
         if isinstance(action, dict) and action.get('type') == 'check_access':
             payload = check_model_access(action.get('model_id'))
         else:
-            payload = infer_action(action)
+            global_rate_limit()
+            try:
+                timeout = max(1, min(180, int(setting("FINSIGHT_QUEUE_TIMEOUT", "120"))))
+            except ValueError:
+                timeout = 120
+            queued_at = time.monotonic()
+            if not INFERENCE_SLOT.acquire(timeout=timeout):
+                raise UserFacingError("Server sedang menjalankan prediksi lain. Silakan coba lagi.")
+            queue_seconds = time.monotonic() - queued_at
+            try:
+                began = time.monotonic()
+                payload = infer_action(action)
+                duration = time.monotonic() - began
+                family = MODELS.get(action.get("model_id"), {}).get("family", "unknown")
+                # Do not log review text, tokens, or user identifiers.
+                LOGGER.warning("inference family=%s batch=%d queue_s=%.2f compute_s=%.2f",
+                               family, payload.get("count", 1), queue_seconds, duration)
+            finally:
+                INFERENCE_SLOT.release()
         return {"id": request_id, "ok": True, "payload": payload}
     except UserFacingError as exc:
         return {"id": request_id, "ok": False, "error": str(exc)}

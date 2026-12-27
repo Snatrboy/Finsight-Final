@@ -1,8 +1,16 @@
 """Neural ABSA inference architecture from Snatrboy/finsight-absa."""
 import json
+import os
 import torch
 from torch import nn
 from transformers import AutoConfig, AutoModel, AutoTokenizer
+
+try:
+    # CPU-only inference needs only a modest thread budget on shared hosting.
+    torch.set_num_threads(max(1, min(4, int(os.getenv("FINSIGHT_TORCH_THREADS", "2")))))
+except (ValueError, RuntimeError):
+    pass
+
 
 class BiLSTMABSA(nn.Module):
     def __init__(self, vocab_size, dim, hidden, dropout):

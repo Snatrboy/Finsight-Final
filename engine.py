@@ -1,7 +1,7 @@
 """Unmodified inference engine adapted from Snatrboy/finsight-absa (GitHub).
 Model weights are loaded only on prediction requests, not on dashboard load.
 """
-import os, gc, threading
+import os, gc, threading, logging, time
 from pathlib import Path
 import numpy as np
 import joblib
@@ -40,13 +40,18 @@ def normalize_model_v2(text):
 
 LOCK = threading.RLock()
 ACTIVE = None
+LOGGER = logging.getLogger("finsight.performance")
 
 def predict(m, texts, connection, token):
     global ACTIVE
     with LOCK:
         key = (connection['repo_id'], connection['revision'], m['artifact_id'])
         if ACTIVE is None or ACTIVE[0] != key:
-            ACTIVE = None; gc.collect()
+            started = time.monotonic()
+            # Hold at most one loaded model in memory. CPU inference and
+            # prediction format stay unchanged.
+            ACTIVE = None
+            gc.collect()
             local = os.environ.get('FINSIGHT_MODEL_DIR')
             root = Path(local) if local else Path(snapshot_download(repo_id=key[0],revision=key[1],token=token,allow_patterns=[key[2]+'/*']))
             folder = root / key[2]
@@ -56,6 +61,8 @@ def predict(m, texts, connection, token):
                 from neural import load_neural
                 obj,aux = load_neural(m,folder)
             ACTIVE = (key,obj,aux)
+            LOGGER.warning("loaded_model family=%s artifact=%s seconds=%.2f",
+                           m['family'], m['artifact_id'], time.monotonic() - started)
         _, obj, aux = ACTIVE
         texts = [normalize_model_v2(t) for t in texts]
         if m['family'] in ('dt','lr','majority'):
